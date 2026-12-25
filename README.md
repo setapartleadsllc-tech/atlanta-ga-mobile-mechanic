@@ -1,1 +1,0 @@
-# atlanta-ga-mobile-mechanic
